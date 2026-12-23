@@ -38,5 +38,3 @@ The Student Learning and Campus Management (SLCM) System is an Android applicati
 - Improved authentication and security.
 - Additional academic management features.
 
-## Contributors
-Add the actual project team members and their contributions.
